@@ -436,17 +436,38 @@ function disposeModel(){
  if(model)try{model.close()}catch{}
  model=null;modelPromise=null
 }
+// Versioned binary segments only. Photos, frames and hand landmarks are never saved here.
+let segmentDB
+async function segmentStore(){
+ if(!self.indexedDB)return null
+ if(!segmentDB)segmentDB=timeout(new Promise((ok,no)=>{
+  const r=indexedDB.open('m1-snow-assets',1)
+  r.onupgradeneeded=()=>r.result.createObjectStore('engine')
+  r.onerror=()=>no(r.error)
+  r.onblocked=()=>no(new Error('Store busy'))
+  r.onsuccess=()=>{
+   const db=r.result
+   db.onversionchange=()=>{db.close();segmentDB=null}
+   ok(db)
+  }
+ }),1200,'storage').catch(()=>null)
+ return segmentDB
+}
 async function fetchBytes(name,expected,onProgress){
  if(chunks.has(name)){onProgress(expected);return chunks.get(name)}
  const file=new URL(name,location.href).href
- let cache
+ let db
  try{
-  if(self.caches){
-   cache=await timeout(caches.open('m1-gestures-3'),800,'cache')
-   const stored=await timeout(cache.match(file),800,'lookup')
-   if(stored){
-    const bytes=new Uint8Array(await timeout(stored.arrayBuffer(),1500,'cache read'))
-    if(bytes.length===expected){chunks.set(name,bytes);onProgress(expected);return bytes}
+  db=await segmentStore()
+  if(db){
+   const stored=await timeout(new Promise((ok,no)=>{
+    const request=db.transaction('engine').objectStore('engine').get(name)
+    request.onsuccess=()=>ok(request.result)
+    request.onerror=()=>no(request.error)
+   }),850,'snapshot')
+   if(stored&&stored.byteLength===expected){
+    const bytes=new Uint8Array(stored)
+    chunks.set(name,bytes);onProgress(expected);return bytes
    }
   }
  }catch{}
@@ -469,7 +490,11 @@ async function fetchBytes(name,expected,onProgress){
    }else bytes=new Uint8Array(await response.arrayBuffer())
    if(bytes.length!==expected)throw new Error('Invalid segment')
    onProgress(expected);chunks.set(name,bytes)
-   if(cache)cache.put(file,new Response(bytes)).catch(()=>{})
+   if(db)try{
+    const tx=db.transaction('engine','readwrite')
+    tx.onerror=e=>e.preventDefault()
+    tx.objectStore('engine').put(bytes.buffer,name)
+   }catch{}
    return bytes
   }catch(e){
    if(trial)throw e
