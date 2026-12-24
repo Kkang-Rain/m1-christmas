@@ -3,13 +3,13 @@
 @font-face{font-family:script;font-display:swap;src:url(script.woff2)}
 *{box-sizing:border-box}body{margin:0;background:#021416;color:#fff1cf;font:14px "Microsoft YaHei",sans-serif;overflow:hidden;user-select:none}canvas{position:fixed;inset:0;touch-action:none}button{color:inherit;background:#082221aa;border:1px solid #f8dc935c;border-radius:40px;cursor:pointer;padding:12px 20px;display:flex;gap:9px;align-items:center;justify-content:center;letter-spacing:1px;font:inherit;backdrop-filter:blur(12px)}button:hover,button.active{background:#ffdf9d;color:#132524}svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
 header,footer{position:fixed;left:4%;right:4%;display:flex;align-items:center;justify-content:space-between}header{top:max(4%,env(safe-area-inset-top))}footer{bottom:max(4%,env(safe-area-inset-bottom));font-size:12px;color:#e7ddc4;letter-spacing:2px;pointer-events:none}.brand{display:flex;align-items:center;gap:13px;color:#efd596;font:14px Georgia;letter-spacing:4px}.brand svg{width:29px;height:32px}.tools{display:flex;gap:10px}.round{width:45px;height:45px;padding:0}
-main{position:fixed;top:49%;left:25%;transform:translate(-50%,-50%);text-align:center;pointer-events:none;transition:.5s;width:46vw}h1{font:normal min(8.1vw,14vh)/.96 script;margin:0;padding:.2em 0 .06em;background:linear-gradient(165deg,#ffefb8 13%,#ffcf78 35%,#fff4c9 56%,#edb65e 80%);color:transparent;background-clip:text;filter:drop-shadow(0 0 16px #ffb94e44)}.name{font:normal clamp(23px,2.3vw,40px) Georgia,"STSong","SimSun",serif;letter-spacing:.15em;display:flex;align-items:center;justify-content:center;gap:16px;margin:2.8vh auto 5vh}.name:before,.name:after{content:"";width:15%;height:1px;background:linear-gradient(90deg,transparent,#d4ae60)}.name:after{transform:rotate(180deg)}
+main{position:fixed;top:49%;left:25%;transform:translate(-50%,-50%);text-align:center;pointer-events:none;transition:opacity .45s,visibility .45s;width:46vw}h1{font:normal min(8.1vw,14vh)/.96 script;margin:0;padding:.2em 0 .06em;background:linear-gradient(165deg,#ffefb8 13%,#ffcf78 35%,#fff4c9 56%,#edb65e 80%);color:transparent;background-clip:text;filter:drop-shadow(0 0 16px #ffb94e44)}.name{font:normal clamp(23px,2.3vw,40px) Georgia,"STSong","SimSun",serif;letter-spacing:.15em;display:flex;align-items:center;justify-content:center;gap:16px;margin:2.8vh auto 5vh}.name:before,.name:after{content:"";width:15%;height:1px;background:linear-gradient(90deg,transparent,#d4ae60)}.name:after{transform:rotate(180deg)}
 #album{margin:auto;pointer-events:auto;background:linear-gradient(115deg,#fae6b3,#eabb6d);border:none;color:#31220d;padding:14px 28px;box-shadow:0 4px 32px #f6c16822;letter-spacing:2px}#album:hover{filter:brightness(1.13)}.hidden,[hidden]{display:none!important}.spread main{opacity:0;visibility:hidden}#back{position:fixed;bottom:max(4%,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%)}.spread footer{display:none}
-.tools{align-items:center}#status{font-size:14px;color:#ffe5af;text-shadow:0 1px 4px #001818}body{font-size:16px}
+.tools{align-items:center}body{font-size:16px}
 #viewer{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;gap:3vw;background:#020f12e8;backdrop-filter:blur(14px);touch-action:none}#big{display:block;max-width:75vw;max-height:75dvh;border:5px solid #fff4d8;box-shadow:0 0 55px #fcdc931f}#close{position:absolute;right:4%;top:4%}#counter{position:absolute;bottom:5%;font:16px Georgia;letter-spacing:4px}
 @media(max-aspect-ratio:4/5){
 header{top:max(2%,env(safe-area-inset-top))}.brand{font-size:11px;letter-spacing:2px;gap:6px}.tools{gap:6px}button{font-size:12px;padding:10px 12px}.round{width:39px;height:39px}
-main{left:50%;top:9%;transform:translateX(-50%);width:100%;height:88%}h1{font-size:min(13vw,7vh);line-height:1.2}br{display:none}.name{margin:0;font-size:21px}#album{position:absolute;bottom:4.5%;left:50%;transform:translateX(-50%);white-space:nowrap;padding:11px 22px}footer{bottom:1.5%;justify-content:center;font-size:10px}footer span:last-child{display:none}#big{max-width:91vw;max-height:68dvh}#prev,#next{position:absolute;bottom:4%;left:15%}#next{left:auto;right:15%}#status{font-size:12px;max-width:49vw;text-align:right}footer{font-size:12px;letter-spacing:1px;bottom:max(1.5%,env(safe-area-inset-bottom))}#album{bottom:max(5%,env(safe-area-inset-bottom))}
+main{left:50%;top:9%;transform:translateX(-50%);width:100%;height:88%}h1{font-size:min(13vw,7vh);line-height:1.2}br{display:none}.name{margin:0;font-size:21px}#album{position:absolute;bottom:4.5%;left:50%;transform:translateX(-50%);white-space:nowrap;padding:11px 22px}footer{bottom:1.5%;justify-content:center;font-size:10px}footer span:last-child{display:none}#big{max-width:91vw;max-height:68dvh}#prev,#next{position:absolute;bottom:4%;left:15%}#next{left:auto;right:15%}footer{font-size:12px;letter-spacing:1px;bottom:max(1.5%,env(safe-area-inset-bottom))}#album{bottom:max(5%,env(safe-area-inset-bottom))}
 }
 #back{white-space:nowrap}
 @media(max-aspect-ratio:4/5){
@@ -62,33 +62,61 @@ main{left:50%;top:9%;transform:translateX(-50%);width:100%;height:88%}h1{font-si
  #dedication{font-size:27px}
 }
 @media (prefers-reduced-motion:reduce){.vowIn{animation:none}}
-#cameraFeed{position:fixed;top:1px;left:1px;width:4px;height:4px;opacity:.01;pointer-events:none;object-fit:contain}
-#status{font-variant-numeric:tabular-nums;line-height:1.4;max-width:min(50vw,340px);text-align:right}
-#status[data-phase="ready"]::before,#status[data-phase="load"]::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;margin:0 6px 2px 0;background:#9ae7bc;box-shadow:0 0 10px #79f4c999}
-#status[data-phase="load"]::before{background:#ffcf76;box-shadow:0 0 8px #ffce76}
-#status[data-phase="retry"]{text-decoration:underline;text-underline-offset:4px;cursor:pointer}
-#notice{position:fixed;z-index:10;max-width:90vw;top:max(60px,calc(46px + env(safe-area-inset-top)));left:50%;transform:translateX(-50%);color:#ffe9b8;background:#06221ef5;font-size:13px;padding:8px 13px;border-radius:16px;text-align:center;box-shadow:0 0 0 1px #d6a85344;white-space:nowrap;pointer-events:none}
-@media(max-width:410px){.brand{font-size:10px;letter-spacing:1px}.brand svg{width:22px}.tools{gap:5px}#status{max-width:52vw;font-size:12px}}
-@media(max-width:360px){.brand{letter-spacing:0}.brand svg{width:16px}#status{font-size:11px}}
+button,#tree,#big{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:2px solid #fff0b7;outline-offset:4px}
+#tree,#big{cursor:pointer}
+#sky{pointer-events:none}
+#gallery{position:fixed;inset:max(74px,calc(env(safe-area-inset-top) + 55px)) max(3vw,env(safe-area-inset-right)) max(90px,calc(env(safe-area-inset-bottom) + 65px)) max(3vw,env(safe-area-inset-left));visibility:hidden;pointer-events:none}
+#gallery.ready{visibility:visible}
+#gallery button{position:absolute;transform:translate(-50%,-50%);border-radius:5px;pointer-events:auto;background:transparent;backdrop-filter:none;padding:0;border:0}
+#gallery button:focus-visible{box-shadow:0 0 18px #f8ce7499}
+@media(hover:hover){#gallery button:hover{box-shadow:0 0 0 1px #f9dd8aa8,0 0 20px #ffcf6033}}
+#albumTitle{position:fixed;top:max(4%,env(safe-area-inset-top));left:50%;transform:translateX(-50%);color:#f9d895;font:36px/45px script,Georgia,serif;opacity:0;pointer-events:none;transition:opacity .3s}
+.spread #albumTitle{opacity:1}
+.spread #tree{cursor:default}
+.spread #album{pointer-events:none}
+#vow{pointer-events:auto}
+@media(max-aspect-ratio:4/5){
+ #albumTitle{top:max(2%,env(safe-area-inset-top));line-height:39px;font-size:30px}
+ #back,#album{min-height:44px}
+ #album{bottom:max(5%,calc(env(safe-area-inset-bottom) + 20px))}
+ footer{bottom:max(1.5%,env(safe-area-inset-bottom))}
+}
+@media (max-height:540px) and (orientation:landscape){
+ header,#albumTitle{top:5px}
+ #gallery{top:53px;bottom:max(55px,calc(env(safe-area-inset-bottom) + 50px))}
+ #back{bottom:max(5px,env(safe-area-inset-bottom));font-size:13px;padding:10px 16px}
+ footer{font-size:10px;letter-spacing:1px}
+}
+@media(min-aspect-ratio:4/5) and (min-height:541px){
+ #gallery{top:calc(4% + 65px);bottom:calc(4% + 68px)}
+}
+@media(orientation:landscape) and (max-height:540px){
+ header,footer{left:max(4%,env(safe-area-inset-left));right:max(4%,env(safe-area-inset-right))}
+ footer{bottom:max(3%,env(safe-area-inset-bottom))}
+ footer span:last-child{display:none}
+}
+@media(max-width:365px){.brand{letter-spacing:1px;gap:4px}.brand svg{width:20px}}
+@media(prefers-reduced-motion:reduce){main,#albumTitle{transition:none}}
 </style>
-<canvas id="sky"></canvas><canvas id="tree"></canvas>
-<header><div class="brand"><svg viewBox="0 0 32 32"><path d="M16 1Q17 15 30 16Q17 17 16 31Q15 17 2 16Q15 15 16 1ZM6 6L10 10M22 22L26 26M26 6L22 10M6 26L10 22"/></svg>DEC · 25</div><div class="tools"><span id="status" role="status">正在连接摄像头…</span><button class="round" id="full" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg></button></div></header>
-<main><h1>Merry <br>Christmas</h1><div class="name">专属m1</div><button id="album"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="M4 18l5-5 3 3 4-5 5 6"/></svg>展开回忆</button></main>
-<footer><span>左右滑动旋转　·　点击照片放大</span><span>食指选图 · 捏合放大 · 双指旋转</span></footer>
+<canvas id="sky" aria-hidden="true"></canvas><canvas id="tree" aria-label="圣诞树，点击照片放大，点击树身展开回忆"></canvas>
+<header><div class="brand"><svg viewBox="0 0 32 32"><path d="M16 1Q17 15 30 16Q17 17 16 31Q15 17 2 16Q15 15 16 1ZM6 6L10 10M22 22L26 26M26 6L22 10M6 26L10 22"/></svg>DEC · 25</div><div class="tools"><button class="round" id="full" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></svg></button></div></header>
+<main><h1>Merry <br>Christmas</h1><div class="name">专属m1</div><button id="album" aria-controls="gallery" aria-expanded="false"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="M4 18l5-5 3 3 4-5 5 6"/></svg>展开回忆</button></main>
+<footer><span>点击照片，读一句情话</span><span>29 张照片　·　29 句情话</span></footer>
+<div id="albumTitle" aria-hidden="true">For m1</div>
+<div id="gallery" role="group" aria-label="29 张圣诞回忆"></div>
 <button id="back" hidden>✦　回到圣诞树</button>
-<video id="cameraFeed" muted playsinline webkit-playsinline autoplay disablepictureinpicture aria-hidden="true"></video>
-<div id="notice" hidden></div>
 <div id="viewer" role="dialog" aria-modal="true" aria-label="圣诞照片" hidden>
  <div id="dedication">For m1</div>
  <button id="close" class="round" aria-label="关闭"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
  <button class="round" id="prev" aria-label="上一张"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
- <figure id="memory"><img id="big" alt="圣诞回忆" draggable="false"><figcaption id="vow" aria-live="polite"></figcaption></figure>
+ <figure id="memory"><img id="big" alt="圣诞回忆" draggable="false" title="点击查看下一张"><figcaption id="vow" aria-live="polite"></figcaption></figure>
  <button class="round" id="next" aria-label="下一张"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
  <div id="counter"></div>
 </div>
 <script>
 const $=id=>document.getElementById(id),c=$('tree').getContext('2d'),b=$('sky').getContext('2d'),pi=Math.PI,tau=2*pi,S=Math.sin,C=Math.cos
-let W,H,X,Y,L,D,mobile,angle=0,speed=0,open=false,mix=0,current=-1,hit=[],drag=null,zoom=1
+let W,H,X,Y,L,D,mobile,angle=0,open=false,mix=0,current=-1,hit=[]
 let seed=91;function R(){return(seed=seed*16807%2147483647)/2147483647}
 function disk(ctx,x,y,r,color){ctx.fillStyle=color;ctx.beginPath();ctx.arc(x,y,r,0,tau);ctx.fill()}
 function glow(ctx,x,y,r,col){let g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,col);g.addColorStop(1,col.slice(0,7)+'00');ctx.fillStyle=g;ctx.fillRect(x-r,y-r,2*r,2*r)}
@@ -99,6 +127,12 @@ let balls=[['#ff9990','#e00820','#530308'],['#fffbd4','#f5ae33','#8a4105'],['#ae
 function stamp(a,x,y,n){c.drawImage(a,x-n/2,y-n/2,n,n)}
 function resize(){
  W=innerWidth;H=innerHeight;mobile=W/H<=.8;D=Math.min(devicePixelRatio,mobile?1.6:1.5);X=W*(mobile?.5:.688);L=Math.min(H*(mobile?.57:.74),W*(mobile?1.13:.69));Y=H*(mobile?.565:.513)-L*.5
+ if(mobile){
+  const top=document.querySelector('.name').getBoundingClientRect().bottom+5
+  const bottom=$('album').getBoundingClientRect().top-3
+  L=Math.max(40,Math.min(L,(bottom-top)/1.21))
+  Y=top+(bottom-top-1.21*L)*.5+L*.13
+ }
  for(let q of [b,c]){q.canvas.width=W*D;q.canvas.height=H*D;q.canvas.style.width=W+'px';q.canvas.style.height=H+'px';q.scale(D,D)}
  seed=341;let g=b.createLinearGradient(0,0,0,H);g.addColorStop(0,'#020b14');g.addColorStop(.79,'#073335');g.addColorStop(1,'#020e17');b.fillStyle=g;b.fillRect(0,0,W,H)
  glow(b,X,Y+.48*L,L*.76,'#13836d77');glow(b,X,Y,L*.32,'#ffb53d38')
@@ -109,7 +143,34 @@ function resize(){
  b.save();b.translate(X,Y+L*1.025);b.scale(1,.17);glow(b,0,0,L*.56,'#56d3aa77');glow(b,0,0,L*.38,'#ffb63a88');b.restore()
  for(let i=0;i<650;i++){let x=(R()-.5)*L,y=(R()-.5)*L*.14;if((x/L)**2+(y/L*6)**2<.21)disk(b,X+x,Y+L*1.023+y,R()*1.4,'#ffd78699')}
 }
-resize();onresize=resize
+// Keep each photo still and separated once the tree has unfolded.
+const gallery=$('gallery'),positions=[],reduced=matchMedia('(prefers-reduced-motion: reduce)')
+const tiles=Array.from({length:29},(_,i)=>{
+ const tile=document.createElement('button')
+ tile.setAttribute('aria-label','放大第 '+(i+1)+' 张照片')
+ tile.setAttribute('aria-haspopup','dialog')
+ tile.onclick=()=>view(i)
+ gallery.appendChild(tile)
+ return tile
+})
+function layout(){
+ resize()
+ const rect=gallery.getBoundingClientRect()
+ let cols=5,w=0
+ for(const n of [5,6,8,10,15]){
+  const size=Math.min(rect.width/n/1.16,rect.height/Math.ceil(29/n)/1.29)
+  if(size>w){cols=n;w=size}
+ }
+ const rows=Math.ceil(29/cols),dx=Math.min(rect.width/cols,w*1.49),dy=Math.min(rect.height/rows,w*1.66)
+ tiles.forEach((tile,i)=>{
+  const row=Math.floor(i/cols),count=Math.min(cols,29-row*cols)
+  const x=rect.width/2+(i%cols-(count-1)/2)*dx,y=rect.height/2+(row-(rows-1)/2)*dy
+  positions[i]={x:rect.left+x,y:rect.top+y,w}
+  Object.assign(tile.style,{left:x+'px',top:y+'px',width:dx*.97+'px',height:dy*.97+'px'})
+ })
+}
+layout();onresize=layout
+if(document.fonts)document.fonts.ready.then(layout)
 // A single small sheet keeps full-resolution photos off the initial loading path.
 const thumbs=[],photos=Array.from({length:29},(_,i)=>'memory-'+i+'.jpg')
 const sheet=new Image()
@@ -143,7 +204,7 @@ function card(i,x,y,w,rot){
  })
  c.save();c.translate(x,y);c.rotate(rot);stamp(frames[i],0,0,w*320/224);c.restore();hit.push({i,x,y,w,alpha:c.globalAlpha})
 }
-let last=0,handDelta=0,burst=-10
+let last=0,burst=-10
 const pine=sprite(1260,q=>{
  q.translate(0,-540)
  for(let j=0;j<7;j++){
@@ -195,8 +256,13 @@ function trails(t,l,y0,fade){
 function frame(ms){
  requestAnimationFrame(frame);let dt=Math.min(.05,(ms-last)/1000),t=ms/1000;last=ms
  if(current>=0)return
- mix+=((open?1:0)-mix)*(1-Math.exp(-dt*5));let step=handDelta*(1-Math.exp(-dt*14));handDelta-=step;if(!drag)angle+=step+dt*(speed+(aim&&ms-seenAt<520?0:open?.035:.084));speed*=Math.exp(-dt*3)
- c.clearRect(0,0,W,H);let l=L*zoom,y0=Y+(L-l)*.5
+ const target=open?1:0
+ mix=reduced.matches?target:target+(mix-target)*Math.exp(-dt*7)
+ if(Math.abs(target-mix)<.008)mix=target
+ if(open&&mix===1&&!gallery.classList.contains('ready'))gallery.classList.add('ready')
+ if(!reduced.matches&&mix<1)angle+=dt*.084
+ if(reduced.matches)t=0
+ c.clearRect(0,0,W,H);let l=L,y0=Y
  for(let [u,v,r,p] of snow){let x=u*W+20*S(p*t),y=(v*H+t*(5+20*r))%H;c.globalAlpha=.24+.5*p;if(r>.94)stamp(lights[2],x,y,22);else disk(c,x,y,r*1.65+.25,'#fffce7')}
  c.globalAlpha=1
  let fade=1-.89*mix
@@ -238,16 +304,25 @@ function frame(ms){
  hit=[];let cards=[],i=0
  for(let [row,count] of [3,6,8,12].entries())for(let j=0;j<count;j++,i++){
  let v=j*tau/count+angle+row*1.29,h=.24+row*.215,z=C(v),x=X+S(v)*l*(.016+.36*h),y=y0+l*(h+.04*z+.023*S(i*9))
- let w=l*(.069+.028*z+.003*row),a=(i%10)*tau/(i>=20?9:10)+angle+Math.floor(i/10)*.27,zz=C(a)
- let gx=W*.5+S(a)*W*(mobile?.397:.427),gy=H*(.245+.231*Math.floor(i/10)+.048*zz),gw=Math.min(W*(mobile?.203:.148),H*.181)*(.72+.28*zz)
- let alpha=Math.max(0,Math.min(1,(z+.08)*4))*(1-mix)+mix*(.69+.31*zz)
- if(alpha>.01)cards.push([z*(1-mix)+zz*mix,i,x+(gx-x)*mix,y+(gy-y)*mix,w*(1-mix)+gw*mix,alpha])
+ let w=l*(.069+.028*z+.003*row)
+ const place=positions[i]
+ let alpha=Math.max(0,Math.min(1,(z+.08)*4))*(1-mix)+mix
+ if(alpha>.01)cards.push([z*(1-mix),i,x+(place.x-x)*mix,y+(place.y-y)*mix,w+(place.w-w)*mix,alpha])
  }
- cards.sort((a,b)=>a[0]-b[0]);for(let [z,i,x,y,w,alpha] of cards){c.globalAlpha=alpha;card(i,x,y,w,.14*S(i*35+1))}c.globalAlpha=1;drawPointer(ms)
+ cards.sort((a,b)=>a[0]-b[0])
+ for(let [z,i,x,y,w,alpha] of cards){c.globalAlpha=alpha;card(i,x,y,w,(.14-.085*mix)*S(i*35+1))}
+ c.globalAlpha=1
 }
 requestAnimationFrame(frame)
-function spread(v){if(open===v)return;burst=performance.now()/1000;open=v;document.body.classList.toggle('spread',v);$('back').hidden=!v;zoom=1}
-$('album').onclick=()=>spread(true);$('back').onclick=()=>spread(false)
+function spread(v){
+ if(open===v)return
+ burst=performance.now()/1000;open=v
+ document.body.classList.toggle('spread',v)
+ $('album').setAttribute('aria-expanded',String(v));$('back').hidden=!v
+ if(!v)gallery.classList.remove('ready')
+}
+$('album').onclick=()=>spread(true)
+$('back').onclick=()=>spread(false)
 const letters=[
  "游乐场的灯都亮了，|我还是先看见了你。",
  "小熊借我抱一秒，|下一秒换我抱你。",
@@ -288,492 +363,53 @@ function setMemory(index){
  caption.classList.remove('vowIn');void caption.offsetWidth;caption.classList.add('vowIn')
  $('big').alt='圣诞回忆 · 第 '+(index+1)+' 张'
 }
+let returnFocus=null
 function view(n){
- current=(n+29)%29
- const index=current,large=new Image()
- $('big').src=thumbs[index]?.toDataURL('image/jpeg',.86)||photos[index]
- $('viewer').hidden=false;setMemory(index)
- $('counter').textContent=String(index+1).padStart(2,'0')+' / 29'
- large.onload=()=>{if(current===index)$('big').src=large.src}
+ if(current<0)returnFocus=document.activeElement
+ const first=current<0
+ current=(n+photos.length)%photos.length
+ const index=current,large=new Image(),big=$('big')
+ large.onload=()=>{if(current===index)big.src=large.src}
  large.src=photos[index]
+ big.src=large.complete&&large.naturalWidth?large.src:thumbs[index]?.toDataURL('image/jpeg',.86)||photos[index]
+ $('viewer').hidden=false;setMemory(index)
+ $('counter').textContent=String(index+1).padStart(2,'0')+' / '+photos.length
+ if(first)$('close').focus({preventScroll:true})
 }
-function hide(){aim=null;focusId=-1;current=-1;$('viewer').hidden=true}
-$('prev').onclick=()=>view(current-1);$('next').onclick=()=>view(current+1);$('close').onclick=hide
-let sx=0;$('viewer').onpointerdown=e=>sx=e.clientX;$('viewer').onpointerup=e=>{if(Math.abs(e.clientX-sx)>45)view(current+(e.clientX<sx?1:-1));else if(e.target===$('viewer'))hide()}
-onkeydown=e=>{if(e.key==='Escape')current>=0?hide():spread(false);if(e.key.startsWith('Arrow')){let s=e.key==='ArrowLeft'?-1:1;current>=0?view(current+s):angle+=.35*s}}
-let el=$('tree')
-el.onpointerdown=e=>{el.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,angle];speed=0}
-el.onpointermove=e=>{if(!drag)return;let f=4/W;let a=drag[2]+(e.clientX-drag[0])*f;speed=Math.max(-2,Math.min(2,(a-angle)*35));angle=a}
-el.onpointercancel=()=>drag=null
-el.onpointerup=e=>{if(!drag)return;let x=e.clientX,y=e.clientY;if(Math.hypot(x-drag[0],y-drag[1])<9){let p=hit.slice().reverse().find(p=>Math.abs(p.x-x)<p.w*.56&&Math.abs(p.y-y)<p.w*.6);if(p)view(p.i);else if(Math.hypot(X-x,Y-y)<L*.1)spread(!open)}drag=null}
-el.onwheel=e=>zoom=Math.min(1.22,Math.max(.65,zoom-e.deltaY*.0006))
+function hide(){
+ current=-1;$('viewer').hidden=true
+ if(returnFocus&&returnFocus!==document.body)returnFocus.focus({preventScroll:true})
+}
+$('prev').onclick=()=>view(current-1)
+$('big').onclick=$('next').onclick=()=>view(current+1)
+$('close').onclick=hide
+$('viewer').onclick=e=>{if(e.target===$('viewer'))hide()}
+onkeydown=e=>{
+ if(e.key==='Escape')current>=0?hide():spread(false)
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  const step=e.key==='ArrowLeft'?-1:1
+  if(current>=0)view(current+step)
+  else if(!open)angle+=.35*step
+ }
+ if(e.key==='Tab'&&current>=0){
+  const controls=[$('close'),$('prev'),$('next')]
+  const n=controls.indexOf(document.activeElement)
+  e.preventDefault();controls[(n+(e.shiftKey?2:1))%3].focus()
+ }
+}
+$('tree').onclick=e=>{
+ const x=e.clientX,y=e.clientY
+ let best=null,dist=Infinity
+ for(let n=hit.length-1;n>=0;n--){
+  const p=hit[n],dx=Math.abs(x-p.x),dy=Math.abs(y-p.y)
+  if(p.alpha<.2)continue
+  if(dx<p.w*.54&&dy<p.w*.59){best=p;break}
+  const d=Math.hypot(dx,dy)
+  if(d<Math.max(23,p.w*.65)&&d<dist){dist=d;best=p}
+ }
+ if(best)view(best.i)
+ else if(!open&&Math.abs(x-X)<L*.49&&y>=Y-L*.12&&y<=Y+L*1.11)spread(true)
+}
 $('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()
 if(!document.fullscreenEnabled)$('full').hidden=true
-let worker,stream,model,run=0,video=document.querySelector('video'),statusText=$('status'),pinched=false,prevX=null,pose='',since=0,hold=0
-
-let aim=null,focusId=-1,seenAt=-Infinity,frameCount=0,releaseCount=0,done=false,lockId=-1
-function hint(s){if(statusText.textContent!==s)statusText.textContent=s}
-function resetGesture(){
- aim=null;focusId=lockId=-1;handDelta=0;prevX=null;pose='';frameCount=releaseCount=0;done=false
-}
-function classify(p,aspect){
- const v=p.map(a=>[a.x*aspect,a.y,(a.z||0)*aspect*.72])
- const d=(i,j)=>Math.hypot(...v[i].map((n,k)=>n-v[j][k]))
- const scale=Math.max(d(5,17),d(0,9)*.88)
- if(scale<.075)return null
- function joint(a,b,c){
- let x=d(a,b),y=d(b,c)
- return (x*x+y*y-d(a,c)**2)/(2*x*y+1e-8)
- }
- let extended=0,folded=0,index=false,middle=false
- for(let i of [5,9,13,17]){
- let straight=joint(i,i+1,i+3)<-.68&&d(i+3,0)>d(i+1,0)+scale*.14
- if(straight){extended++;if(i===5)index=true;if(i===9)middle=true}
- else if(joint(i,i+1,i+3)>-.18||d(i+3,0)<d(i+1,0)*.96)folded++
- }
- const gap=Math.hypot((p[4].x-p[8].x)*aspect,p[4].y-p[8].y)/scale
- // Separate the thumb from a closed palm, and protect a bent index pinch.
- const thumbUp=d(4,0)>1.55*scale&&d(4,9)>.82*scale
- const fist=!thumbUp&&folded>=3&&extended===0&&d(8,0)<scale*1.42&&d(8,5)<.72*scale
- const pinch=gap<.29&&d(4,8)<scale*.5&&!fist&&(extended>0||d(8,0)>scale*1.28)
- const kind=fist?'握拳':pinch?'捏合':extended===4&&gap>.52?'张掌':index&&extended===1?'指向':index&&middle&&extended===2?'旋转':'等待'
- return {kind,gap}
-}
-function targetAt(x,y){
- let best=-1,cost=Infinity
- for(const a of hit){
- if(a.alpha<.5)continue
- const r=Math.hypot(x-a.x,y-a.y)
- if(r>Math.max(40,a.w*.88))continue
- let score=r-a.w*.28-(a.i===focusId?9:0)
- if(score<=cost){cost=score;best=a.i}
- }
- return best
-}
-function gesture(p,now){
- if(now-seenAt>520)resetGesture()
- const result=p?.length===21&&classify(p,video.videoWidth/video.videoHeight||1)
- if(!result){if(!pose)hint(open?'食指选图 · 双指旋转':'张掌展开 · 握拳收拢');return}
- seenAt=now
- const {kind,gap}=result
- if(gap>.5){if(++releaseCount>=2)pinched=false}else releaseCount=0
- if(kind!==pose){
- pose=kind;since=now;frameCount=0;done=false;prevX=null
- if(kind==='捏合')lockId=focusId
- }
- frameCount++
- if(current<0&&(kind==='指向'||kind==='等待'&&gap>.46)){
- if(kind==='指向'){
- // Keep the last highlighted photo during the finger's approach to the thumb.
- if(gap<.56&&focusId>=0)return
- const clamp=x=>Math.max(.01,Math.min(.99,x))
- const x=W*clamp(.5+(.5-p[8].x)*1.48),y=H*clamp(.5+(p[8].y-.44)*1.42)
- aim=aim?{x:aim.x*.52+x*.48,y:aim.y*.52+y*.48}:{x,y}
- focusId=targetAt(aim.x,aim.y)
- hint(focusId>=0?'已选中 · 捏合放大':'食指移到照片上')
- }else if(now-since>230){aim=null;focusId=-1;hint('食指选图 · 双指旋转')}
- }else if(kind==='旋转'&&current<0){
- aim=null;focusId=-1;hint('双指左右移动旋转')
- const x=1-(p[5].x+p[9].x+p[17].x)/3
- if(prevX===null||Math.abs(x-prevX)>.17)prevX=x
- if(frameCount>=2&&Math.abs(x-prevX)>.009){handDelta+=(x-prevX)*4.8;prevX=x}
- }else if(kind==='张掌'||kind==='握拳'){aim=null;focusId=-1;hint(kind==='握拳'?'握拳 · 收拢':open?'食指选图 · 双指旋转':'张掌 · 展开')}
- if(done||frameCount<2||(frameCount<3&&now-since<235)||now-since<(kind==='捏合'?110:190)||now<hold)return
- if(kind==='捏合'&&!pinched){
- pinched=true;hold=now+340
- if(current>=0)hide()
- else if(lockId>=0&&hit.some(a=>a.i===lockId))view(lockId)
- else hint('先伸食指选中照片')
- }else if(kind==='握拳'){hide();spread(false)}
- else if(kind==='张掌'&&current<0){spread(true);hint('食指选图 · 双指旋转')}
- done=true
-}
-function drawPointer(ms){
- if(!aim||ms-seenAt>520||current>=0)return
- let a=hit.find(a=>a.i===focusId)
- c.save();c.strokeStyle='#fff8bf';c.shadowColor='#ffa725';c.shadowBlur=12;c.lineWidth=3
- if(a){c.translate(a.x,a.y);c.rotate(.14*S(a.i*35+1));c.strokeRect(-a.w*.55,-a.w*.61,a.w*1.1,a.w*1.22)}
- c.restore()
- c.save();c.strokeStyle='#fff';c.lineWidth=2;c.beginPath();c.arc(aim.x,aim.y,12,0,tau);c.stroke();disk(c,aim.x,aim.y,5,a?'#ffd34d':'white');c.restore()
-}
-// Safari uses the live HTML video and an ordinary canvas on the main thread.
-// Only the model and runtime are cached. Camera frames never go to the network.
-const assetSizes={"m": [4061601, [894472, 894472, 894472, 894471]], "w": [9574032, [724901, 724901, 724901, 724901]], "n": [9448638, [724065, 724065, 724065, 724065]]}
-const apple=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)||(/Safari/.test(navigator.userAgent)&&!/Chrome|Chromium|Android/.test(navigator.userAgent))
-const surface=document.createElement('canvas'),paint=surface.getContext('2d',{alpha:false})
-let packagePromise=null,modelPromise=null,cameraPending=false,playing=false,guideTimer=0,ready=false
-let manualResume=null,lifeTimer,previewTimer,percentage=0,slowMode=false,lastCameraTick=0
-const chunks=new Map()
-const timeout=(promise,ms,reason)=>new Promise((resolve,reject)=>{
- const timer=setTimeout(()=>reject(new Error(reason)),ms)
- Promise.resolve(promise).then(x=>{clearTimeout(timer);resolve(x)},e=>{clearTimeout(timer);reject(e)})
-})
-const fresh=id=>run===id&&!document.hidden
-function state(phase,text){
- statusText.dataset.phase=phase;hint(text)
- if(phase==='retry'){
-  statusText.tabIndex=0;statusText.setAttribute('role','button')
- }else{statusText.removeAttribute('tabindex');statusText.setAttribute('role','status')}
-}
-function note(text,ms=3600){
- clearTimeout(guideTimer);$('notice').hidden=!text;$('notice').textContent=text
- if(text&&ms)guideTimer=setTimeout(()=>$('notice').hidden=true,ms)
-}
-function message(text){
- if(stream&&!ready&&playing&&statusText.dataset.phase!=='retry')state('load',text)
-}
-function haltTracker(){
- clearTimeout(lifeTimer);clearTimeout(previewTimer)
- if(worker)worker.terminate()
- worker=null;ready=false;slowMode=false;resetGesture();pinched=false;seenAt=-Infinity;note('')
-}
-function stop(){
- run++;haltTracker();manualResume=null;cameraPending=false;playing=false
- let s=stream;stream=null;video.srcObject=null
- if(s)s.getTracks().forEach(track=>{track.onended=null;track.stop()})
-}
-function disposeModel(){
- if(model)try{model.close()}catch{}
- model=null;modelPromise=null
-}
-// Versioned binary segments only. Photos, frames and hand landmarks are never saved here.
-let segmentDB
-async function segmentStore(){
- if(!self.indexedDB)return null
- if(!segmentDB)segmentDB=timeout(new Promise((ok,no)=>{
-  const r=indexedDB.open('m1-snow-assets',1)
-  r.onupgradeneeded=()=>r.result.createObjectStore('engine')
-  r.onerror=()=>no(r.error)
-  r.onblocked=()=>no(new Error('Store busy'))
-  r.onsuccess=()=>{
-   const db=r.result
-   db.onversionchange=()=>{db.close();segmentDB=null}
-   ok(db)
-  }
- }),1200,'storage').catch(()=>null)
- return segmentDB
-}
-async function fetchBytes(name,expected,onProgress){
- if(chunks.has(name)){onProgress(expected);return chunks.get(name)}
- const file=new URL(name,location.href).href
- let db
- try{
-  db=await segmentStore()
-  if(db){
-   const stored=await timeout(new Promise((ok,no)=>{
-    const request=db.transaction('engine').objectStore('engine').get(name)
-    request.onsuccess=()=>ok(request.result)
-    request.onerror=()=>no(request.error)
-   }),850,'snapshot')
-   if(stored&&stored.byteLength===expected){
-    const bytes=new Uint8Array(stored)
-    chunks.set(name,bytes);onProgress(expected);return bytes
-   }
-  }
- }catch{}
- for(let trial=0;trial<2;trial++){
-  const controller=new AbortController()
-  let timer
-  const touch=()=>{clearTimeout(timer);timer=setTimeout(()=>controller.abort(),trial?21000:13000)}
-  try{
-   touch()
-   const response=await fetch(file+(trial?'?retry=1':''),{signal:controller.signal,cache:trial?'reload':'default'})
-   if(!response.ok)throw new Error('HTTP '+response.status)
-   let bytes
-   if(response.body&&response.body.getReader){
-    const r=response.body.getReader();bytes=new Uint8Array(expected);let offset=0
-    for(;;){let {value,done}=await r.read();if(done)break
-     if(offset+value.length>expected)throw new Error('Invalid segment length')
-     bytes.set(value,offset);offset+=value.length;touch();onProgress(offset)
-    }
-    if(offset!==expected)throw new Error('Incomplete segment')
-   }else bytes=new Uint8Array(await response.arrayBuffer())
-   if(bytes.length!==expected)throw new Error('Invalid segment')
-   onProgress(expected);chunks.set(name,bytes)
-   if(db)try{
-    const tx=db.transaction('engine','readwrite')
-    tx.onerror=e=>e.preventDefault()
-    tx.objectStore('engine').put(bytes.buffer,name)
-   }catch{}
-   return bytes
-  }catch(e){
-   if(trial)throw e
-   message('网络较慢 · 正在重试')
-  }finally{clearTimeout(timer)}
- }
-}
-async function inflate(parts,expected){
- const blob=new Blob(parts)
- let output
- if(typeof DecompressionStream==='function'){
-  try{output=new Uint8Array(await new Response(blob.stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer())}catch{}
- }
- if(!output){
-  const {gunzipSync}=await import('./unzip.js')
-  output=gunzipSync(new Uint8Array(await blob.arrayBuffer()))
- }
- if(output.length!==expected)throw new Error('Unexpected model size')
- return output
-}
-function packEngine(portable=false){
- if(packagePromise&&!portable)return packagePromise
- const promise=(async()=>{
-  const mp=await timeout(import('./vision_bundle.js'),13000,'runtime import')
-  const engine=!portable&&await mp.FilesetResolver.isSimdSupported()?'w':'n'
-  let jobs=[],progress={},total=0,pieces={m:[],w:[],n:[]}
-  for(let i=0;i<4;i++)for(let key of ['m',engine]){
-   const size=assetSizes[key][1][i];total+=size
-   jobs.push(async()=>{
-    const name='snow3-'+key+i+'.bin'
-    pieces[key][i]=await fetchBytes(name,size,n=>{
-     progress[name]=n
-     const percent=Math.min(99,Math.floor(Object.values(progress).reduce((a,b)=>a+b,0)*100/total))
-     if(percent!==percentage){percentage=percent;message('准备手势 · '+percent+'%')}
-    })
-   })
-  }
-  await Promise.all(Array.from({length:3},async()=>{while(jobs.length)await jobs.shift()()}))
-  message('正在启动识别…')
-  const [task,wasm]=await Promise.all([inflate(pieces.m,assetSizes.m[0]),inflate(pieces[engine],assetSizes[engine][0])])
-  const files={wasmLoaderPath:new URL(engine==='w'?'vision_wasm_internal.js':'portable.js',location.href).href,wasmBinaryPath:URL.createObjectURL(new Blob([wasm],{type:'application/wasm'}))}
-  chunks.clear()
-  return {mp,files,task,engine}
- })()
- packagePromise=promise
- promise.catch(()=>{if(packagePromise===promise)packagePromise=null})
- return promise
-}
-async function directEngine(){
- const mp=await import('./vision_bundle.js?direct=1')
- const task=await fetch('./hand.task').then(r=>{if(!r.ok)throw new Error('Model unavailable');return r.arrayBuffer()})
- return {mp,engine:'original',task:new Uint8Array(task),files:{wasmLoaderPath:new URL('vision_wasm_internal.js',location.href).href,wasmBinaryPath:new URL('vision_wasm_internal.wasm',location.href).href}}
-}
-function mainModel(pack){
- if(model)return Promise.resolve(model)
- if(!modelPromise){
-  const canvas=document.createElement('canvas')
-  modelPromise=pack.mp.HandLandmarker.createFromOptions(pack.files,{
-   canvas,baseOptions:{modelAssetBuffer:pack.task,delegate:'CPU'},runningMode:'VIDEO',
-   numHands:1,minHandDetectionConfidence:.53,minHandPresenceConfidence:.54,minTrackingConfidence:.52
-  }).then(instance=>(model=instance),e=>{modelPromise=null;throw e})
- }
- return modelPromise
-}
-function cropFrame(){
- let w=video.videoWidth,h=video.videoHeight
- if(!w||!h||video.readyState<2)return false
- const k=Math.min(1,400/Math.max(w,h));w=Math.round(w*k);h=Math.round(h*k)
- if(surface.width!==w||surface.height!==h){surface.width=w;surface.height=h}
- paint.drawImage(video,0,0,w,h)
- return true
-}
-function predictions(id,points){
- if(!fresh(id))return
- if(!ready){
-  ready=true;slowMode=false;clearTimeout(previewTimer);note('');resetGesture()
-  state('ready','张掌展开 · 握拳收拢')
- }
- lastCameraTick=performance.now()
- gesture(points,lastCameraTick)
-}
-function workerLoop(id,pack){
- return new Promise((resolve,reject)=>{
-  let w
-  try{w=worker=new Worker('./snow-worker.js')}catch(e){reject(e);return}
-  let first=true
-  function blocked(err){
-   if(worker!==w)return
-   clearTimeout(lifeTimer);w.terminate();worker=null
-   if(first)reject(err)
-   else if(fresh(id))runMain(id,pack).catch(e=>unavailable(id,e))
-  }
-  const guard=ms=>{clearTimeout(lifeTimer);lifeTimer=setTimeout(()=>blocked(new Error('Worker timeout')),ms)}
-  const send=async()=>{
-   if(!fresh(id)||worker!==w)return
-   try{
-    guard(4000)
-    const frame=await createImageBitmap(video)
-    if(!fresh(id)||worker!==w){frame.close();return}
-    w.postMessage({frame,time:performance.now()},[frame])
-   }catch(e){blocked(e)}
-  }
-  w.onerror=e=>blocked(e)
-  w.onmessage=({data})=>{
-   if(!fresh(id)||worker!==w)return
-   if(data.error){blocked(new Error(data.error));return}
-   if(data.ready){send();return}
-   clearTimeout(lifeTimer);predictions(id,data.points)
-   if(first){first=false;resolve()}
-   lifeTimer=setTimeout(send,36)
-  }
-  guard(10000)
-  w.postMessage({init:true,task:pack.task,files:pack.files})
- })
-}
-async function runMain(id,pack){
- if(!fresh(id))return
- const machine=await timeout(mainModel(pack),14500,'Engine timeout')
- if(!fresh(id))return
- let failed=0,lastFrame=-1,stalled=0,started=performance.now()
- const tick=()=>{
-  if(!fresh(id))return
-  let t=performance.now()
-  try{
-   if((lastFrame!==video.currentTime||!ready)&&cropFrame()){
-    lastFrame=video.currentTime
-    const result=machine.detectForVideo(surface,t)
-    predictions(id,result.landmarks[0]);failed=0;stalled=0
-   }else if(t-(ready?lastCameraTick:started)>4200){
-    if(++stalled>=2){cameraError(id,new Error('Camera stalled'));return}
-    resumeVideo(id);lastCameraTick=started=t
-   }
-  }catch(e){
-   if(++failed>=3){disposeModel();unavailable(id,e);return}
-  }
-  lifeTimer=setTimeout(tick,Math.max(32,(current<0?85:110)-(performance.now()-t)))
- }
- tick()
-}
-// Detect a deliberate, broad movement across the front camera during a slow download.
-// Motion mode works without WebGL, WebAssembly or any additional network resources.
-function waveDetector(){
- let prev=null,startX=0,at=0,last=0,lockUntil=0,count=0
- return (pixels,now)=>{
-  let old=prev;prev=pixels
-  if(!old||now<lockUntil)return 0
-  let n=0,sum=0
-  for(let i=0;i<pixels.length;i+=4){
-   if(Math.abs(pixels[i]-old[i])+Math.abs(pixels[i+1]-old[i+1])+Math.abs(pixels[i+2]-old[i+2])<86)continue
-   n++;sum+=1-((i/4)%80+.5)/80
-  }
-  if(n<50||n>1900){if(now-last>210||n>1900)count=0;return 0}
-  const x=sum/n
-  if(!count||now-at>1150||now-last>240){
-   at=now;startX=x;count=0
-  }
-  last=now;count++
-  if(count>=4&&now-at>145&&Math.abs(x-startX)>.37){
-   const dir=Math.sign(x-startX);count=0;lockUntil=now+1050;return dir
-  }
-  return 0
- }
-}
-function lightweight(id){
- if(!fresh(id)||ready||slowMode)return
- slowMode=true
- const scan=document.createElement('canvas');scan.width=80;scan.height=60
- const q=scan.getContext('2d',{willReadFrequently:true}),wave=waveDetector()
- const hints=()=>note(current>=0?'挥手左右翻页':'向右挥展开 · 向左挥收拢',4800)
- hints()
- const sample=()=>{
-  if(!fresh(id)||ready||!slowMode)return
-  if(video.readyState>=2&&!video.paused){
-   try{
-    q.drawImage(video,0,0,80,60)
-    const dir=wave(q.getImageData(0,0,80,60).data,performance.now())
-    if(dir){
-     if(current>=0)view(current-dir);else spread(dir>0)
-     hints()
-    }
-   }catch{}
-  }
-  previewTimer=setTimeout(sample,68)
- }
- sample()
-}
-function unavailable(id,e){
- if(!fresh(id))return
- console.warn('Gesture startup:',e?.message||e)
- clearTimeout(lifeTimer);if(worker)worker.terminate();worker=null
- ready=false
- if(!stream||video.readyState<2){cameraError(id,e);return}
- lightweight(id)
- state('retry','挥手可用 · 点此重试')
- manualResume=()=>{if(!fresh(id))return;manualResume=null;initTracking(id)}
-}
-async function initTracking(id){
- if(!fresh(id))return
- clearTimeout(previewTimer);slowMode=false;percentage=0
- state('load','准备手势 · 0%')
- previewTimer=setTimeout(()=>lightweight(id),7000)
- try{
-  if(model){message('正在恢复手势…');await runMain(id,null);return}
-  let pack
-  try{pack=await timeout(packEngine(),65000,'Download timed out')}
-  catch(e){
-   if(!fresh(id))return
-   message('切换备用模型…')
-   lightweight(id)
-   pack=await timeout(directEngine(),30000,'Backup download timed out')
-  }
-  if(!fresh(id))return
-  message('正在启动识别…')
-  if(!apple&&window.Worker&&window.OffscreenCanvas&&window.createImageBitmap){
-   try{await workerLoop(id,pack);return}catch(e){if(!fresh(id))return;message('切换兼容模式…')}
-  }
-  try{await runMain(id,pack)}catch(e){
-   if(!fresh(id))return
-   if(pack.engine!=='w')throw e
-   disposeModel();message('切换兼容模式…')
-   const backup=await timeout(packEngine(true),42000,'Compatibility download timed out')
-   if(fresh(id))await runMain(id,backup)
-  }
- }catch(e){unavailable(id,e)}
-}
-function cameraError(id,e){
- if(!fresh(id))return
- stop()
- const denied=e?.name==='NotAllowedError'
- state('retry',denied?'相机未授权 · 点此重试':'相机未启动 · 点此重试')
- if(denied)note('请在浏览器的网站设置里允许使用相机',5000)
- manualResume=startCamera
-}
-async function resumeVideo(id){
- if(!fresh(id)||!stream)return
- try{
-  video.muted=true;video.playsInline=true
-  await timeout(video.play(),5500,'Playback timeout')
-  if(!fresh(id))return
-  if(!video.videoWidth||video.readyState<2){
-   await timeout(new Promise(resolve=>video.addEventListener('loadeddata',resolve,{once:true})),4800,'Camera not ready')
-  }
-  if(!fresh(id))return
-  if(!playing){playing=true;manualResume=null;initTracking(id)}
-  else if(ready)state('ready','张掌展开 · 握拳收拢')
- }catch(e){
-  if(!fresh(id))return
-  state('retry','轻点屏幕恢复相机')
-  manualResume=()=>resumeVideo(id)
-  document.addEventListener('pointerdown',()=>{if(fresh(id)&&manualResume)manualResume()},{once:true,passive:true})
- }
-}
-async function startCamera(){
- if(document.hidden||stream||cameraPending)return
- if(!navigator.mediaDevices?.getUserMedia){
-  state('retry','请在系统浏览器中打开');return
- }
- const id=++run;cameraPending=true;manualResume=null;note('');state('load','等待摄像头授权…')
- try{
-  let s
-  try{
-   s=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'user'},width:{ideal:640},height:{ideal:480},frameRate:{ideal:20}},audio:false})
-  }catch(e){
-   if(!fresh(id))return
-   if(!['OverconstrainedError','TypeError'].includes(e.name))throw e
-   s=await navigator.mediaDevices.getUserMedia({video:true,audio:false})
-  }
-  if(!fresh(id)){s.getTracks().forEach(a=>a.stop());return}
-  stream=s;cameraPending=false;video.srcObject=s
-  const track=s.getVideoTracks()[0]
-  if(track)track.onended=()=>{if(fresh(id))cameraError(id,new Error('Camera stopped'))}
-  await resumeVideo(id)
- }catch(e){cameraError(id,e)}
-}
-statusText.onclick=()=>{if(manualResume)manualResume()}
-statusText.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();statusText.click()}}
-video.onpause=()=>{if(playing&&stream&&!document.hidden){const id=run;setTimeout(()=>{if(fresh(id)&&video.paused)resumeVideo(id)},400)}}
-onpagehide=stop
-document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else startCamera()})
-onpageshow=e=>{if(e.persisted)startCamera()}
-startCamera()
 </script></html>
